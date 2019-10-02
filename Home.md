@@ -16,7 +16,7 @@ The next step will likely be some basic tooling and some pointers on how all of 
 
 [SourceTree - Git GUI](https://www.sourcetreeapp.com/) that can make interacting with GIT a little bit easier if the command line interface (CLI) of GIT is intimidating.  There are a number of GIT Gui's out there, and VS Code even has extensions that make life easier all in the same tool. Some are better than others when it comes to features and ease of use and this recommendation is a good start.
 
-[Technical Documents]
+## Technical Documents
 
 Here are a list of documents you may want to familiarize yourself with in order of importance when contributing to this repo. 
 
