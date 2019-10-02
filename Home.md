@@ -2,7 +2,7 @@
 
 So you want to help and are looking for a simple guide? You've come to the right place. We hope this documentation serves as a good first step!
 
-First, you may want to familiarize yourself with the TIP initiative and the group working on the technical aspects of it. The documentation is conveniently located here: [TVB TIP Links](https://www.tvb.org/Public/AutomatedTV/TVInterfacePractices(TIP)Initiative.aspx) . And the charter is located [here] (https://docs.google.com/document/d/1szWTZwmWSDvqTYJuONhgwSEKzmtc8jBs28OSc8kggH8/edit).
+First, you may want to familiarize yourself with the TIP initiative and the group working on the technical aspects of it. The documentation is conveniently located here: [TVB TIP Links](https://www.tvb.org/Public/AutomatedTV/TVInterfacePractices(TIP)Initiative.aspx) . And the charter is located [here](https://docs.google.com/document/d/1szWTZwmWSDvqTYJuONhgwSEKzmtc8jBs28OSc8kggH8/edit).
 
 The next step will likely be some basic tooling and some pointers on how all of this works, in case you don't already know.  Don't worry if the information becomes a little confusing. There are a number of people from the group who can help orient you and there are checks to prevent accidents from adversely affecting the code-base, so don't be scared.
 
