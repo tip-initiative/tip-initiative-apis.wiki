@@ -8,7 +8,7 @@ The next step will likely be some basic tooling and some pointers on how all of 
 
 ## Tooling
 
-[Microsoft Visual Studio Code](https://code.visualstudio.com/) -- A good text editor is all you need to alter the code in this repository, but if you want syntax highlighting and additions that make life a little easier, you may want to use an actual editor like a free tools we recommend, Visual Studio Code.
+[Microsoft Visual Studio Code](https://code.visualstudio.com/) -- A good text editor is all you need to alter the code in this repository, but if you want syntax highlighting and additions that make life a little easier, you may want to use an actual editor like this free tool we recommend--Visual Studio Code.
 
 [VS Code YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) is the VS Code extension that will give you the syntax highlighting for YAML. Syntax highlighting changes the color of the words in a document to indicate its syntactic function.
 
