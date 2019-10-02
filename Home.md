@@ -22,7 +22,7 @@ Here are a list of documents you may want to familiarize yourself with in order 
 
 [TIP Initiative Google Doc](https://docs.google.com/spreadsheets/d/1J1v6ol6hSEWSlUPF4ZPMq-TMc_See3ZprvwjS_HqZic/edit#gid=221363020) details out the properties that are or will be included in this code base.
 
-[GIT Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) give you and introduction in how GIT specifically works and how version control systems (VCS) work in general. 
+[GIT Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) gives you and introduction in how GIT specifically works and how version control systems (VCS) work in general. 
 
 [Open API Specifications 3.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.0.md) is the structure the TIP initiative follows when creating TIP API specifications.
 
