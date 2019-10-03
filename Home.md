@@ -16,6 +16,8 @@ The next step will likely be some basic tooling and some pointers on how all of 
 
 [SourceTree - Git GUI](https://www.sourcetreeapp.com/) that can make interacting with GIT a little bit easier if the command line interface (CLI) of GIT is intimidating.  There are a number of GIT Gui's out there, and VS Code even has extensions that make life easier all in the same tool. Some are better than others when it comes to features and ease of use and this recommendation is a good start.
 
+[openapi-generator](https://github.com/OpenAPITools/openapi-generator) Code generation for server stubs and client SDKs. It also provides a command line utility for validating OpenAPI syntax (openapi-generator validate). Circleci is currently running openapi-generator validate on all incoming Pull Requests, you can run these same tests locally before pushing changes.
+
 ## Technical Documents
 
 Here are a list of documents you may want to familiarize yourself with in order of importance when contributing to this repo. 
