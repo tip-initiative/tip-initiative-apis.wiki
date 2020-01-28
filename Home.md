@@ -31,4 +31,10 @@ Here are a list of documents you may want to familiarize yourself with in order 
 
 [Open API Specifications 3.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.0.md) is the structure the TIP initiative follows when creating TIP API specifications.
 
+API style follows the Microsoft API developer guidelines https://github.com/microsoft/api-guidelines/blob/vNext/Guidelines.md
+- Apply lowerCamelCase to all elements
+- Apply capitalization to all words introducing an array objects "Audience Details"
+- Apply capitalization to all words in an objects name "Audience"  
+
+
 
