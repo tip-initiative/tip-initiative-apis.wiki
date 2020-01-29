@@ -14,9 +14,9 @@ The next step will likely be some basic tooling and some pointers on how all of 
 
 [VS Code Open API (Swagger) Editor](https://marketplace.visualstudio.com/items?itemName=42Crunch.vscode-openapi) is the extension that will allow you to navigate the OAS document more easily and verify that the code is written correctly.
 
-[SourceTree - Git GUI](https://www.sourcetreeapp.com/) that can make interacting with GIT a little bit easier if the command line interface (CLI) of GIT is intimidating.  There are a number of GIT Gui's out there, and VS Code even has extensions that make life easier all in the same tool. Some are better than others when it comes to features and ease of use and this recommendation is a good start.
+[SourceTree - Git GUI](https://www.sourcetreeapp.com/) that can make interacting with GIT a little bit easier if the command line interface (CLI) of GIT is intimidating.  There are a number of GIT GUIs out there, and VS Code even has extensions that make life easier all in the same tool. Some are better than others when it comes to features and ease of use and this recommendation is a good start.
 
-[OAS Code Generators](https://github.com/OAI/OpenAPI-Specification/blob/master/IMPLEMENTATIONS.md) - An exhaustive list of code generating tools. These tools can create stub code to ramp-up development against TIP specfications. Below are a couple of vendor favorites. 
+[OAS Code Generators](https://github.com/OAI/OpenAPI-Specification/blob/master/IMPLEMENTATIONS.md) - An exhaustive list of code generating tools. These tools can create stub code to ramp-up development against TIP specifications. Below are a couple of vendor favorites. 
 * [NSwag](https://github.com/RicoSuter/NSwag) - NSwag is a Swagger/OpenAPI 2.0 and 3.0 toolchain for .NET, .NET Core, Web API, ASP.NET Core, TypeScript (jQuery, AngularJS, Angular 2+, Aurelia, KnockoutJS and more) and other platforms, written in C#.
 * [openapi-generator](https://github.com/OpenAPITools/openapi-generator) Code generation for server stubs and client SDKs. It also provides a command line utility for validating OpenAPI syntax (openapi-generator validate). Circleci is currently running openapi-generator validate on all incoming Pull Requests, you can run these same tests locally before pushing changes.
  
